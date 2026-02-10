@@ -1,0 +1,72 @@
+{
+  "book_id": "soviet-dissident-magical-realism-gender-dynamics",
+  "title": "The Grammar of Interrogation",
+  "tagline": "In a world of state-sanctioned silence, a woman discovers her inherited magic is the ultimate act of dissent, forcing her to confront the hidden mechanisms of power and memory.",
+  "target_words": 72400,
+  "actual_words": 72400,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Inherited Female Power",
+    "The Dissidence of Memory",
+    "The Alchemy of the Mundane",
+    "Surveillance and Inner Life"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Colour of Resigned Sky",
+      "words": 6581
+    },
+    {
+      "ch": 2,
+      "title": "Comrade Gennady's Hollow Toolbox",
+      "words": 6581
+    },
+    {
+      "ch": 3,
+      "title": "A Silence in the Pipes",
+      "words": 6581
+    },
+    {
+      "ch": 4,
+      "title": "The Dust of Obsolete Blooms",
+      "words": 6581
+    },
+    {
+      "ch": 5,
+      "title": "The Hall of Personal Effects",
+      "words": 6581
+    },
+    {
+      "ch": 6,
+      "title": "A Memory Made Manifest",
+      "words": 6581
+    },
+    {
+      "ch": 7,
+      "title": "Waiting for the Iron Lie",
+      "words": 6581
+    },
+    {
+      "ch": 8,
+      "title": "An Argument Between Metals",
+      "words": 6581
+    },
+    {
+      "ch": 9,
+      "title": "The Grammar of Interrogation",
+      "words": 6581
+    },
+    {
+      "ch": 10,
+      "title": "A Condition of the Air",
+      "words": 6581
+    },
+    {
+      "ch": 11,
+      "title": "The Vessel of the Silence",
+      "words": 6581
+    }
+  ]
+}
